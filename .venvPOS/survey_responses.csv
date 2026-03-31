@@ -1,0 +1,16 @@
+student_id,name,age,gender,major,study_hours_per_day,gpa,satisfaction_score,uses_library,owns_laptop
+1,Sophea,20,Female,Computer Science,4.5,3.8,8,Yes,Yes
+2,Dara,22,Male,Business,3.0,3.2,7,No,Yes
+3,Maly,21,Female,Data Analytics,5.0,3.9,9,Yes,Yes
+4,Ratha,23,Male,Engineering,2.5,2.8,6,Yes,No
+5,Chanthy,20,Female,Mathematics,6.0,4.0,10,Yes,Yes
+6,Borey,24,Male,Computer Science,3.5,3.5,7,No,Yes
+7,Sreynich,21,Female,Business,4.0,3.6,8,Yes,Yes
+8,Visal,22,Male,Data Analytics,5.5,3.7,9,Yes,Yes
+9,Pisey,20,Female,Engineering,3.0,3.1,6,No,No
+10,Kosal,23,Male,Mathematics,4.5,3.4,7,Yes,Yes
+11,Sreymom,21,Female,Computer Science,5.0,3.8,8,Yes,Yes
+12,Panha,22,Male,Business,2.0,2.5,5,No,Yes
+13,Leakhena,20,Female,Data Analytics,6.5,4.0,10,Yes,Yes
+14,Sothea,24,Male,Engineering,4.0,3.3,7,Yes,No
+15,Ratana,21,Female,Mathematics,3.5,3.6,8,No,Yes
